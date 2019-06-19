@@ -1,0 +1,11 @@
+Project Idea 1 Understand what topics and themes drive positive and negative sentiment in different categories. I am planning to use the dataset that is relatively clean and picked it up from ucl ml repository. 
+
+http://archive.ics.uci.edu/ml/datasets/Sentiment+Labelled+Sentences
+
+It ranks high on both dimensions of feasibility. My need to work with unstrucutured data continues to grow and the only way I have every tried to do topic modelling is using SPSS text mining and doing initial n-gram in R.
+Would love to use this as a chance to deeply understand topic modelling on unstructured dataset and see how i can apply different classification models over it.
+
+
+Project Idea 2
+
+There is a live creative attribution modelling project that is being done to understand what creative attributes drive incremental performance. We have tried two techniques Logistic and CHAID and we are getting some different predictors. Would like to use this project to understand why the model outputs are so different and what is the best techniques for such a dataset
